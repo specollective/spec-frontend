@@ -25,7 +25,8 @@
     "wordmarkLine2": "Education Ecosystem",
     "language": "Idioma",
     "switchTo": "Cambiar a {{language}}",
-    "menu": "Menú"
+    "menu": "Menú",
+    "news": "Noticias"
   },
   "hero": {
     "titleLines": [
@@ -360,5 +361,15 @@
   },
   "breadcrumb": {
     "home": "GIEE"
+  },
+  "news": {
+    "back": "← Volver a GIEE",
+    "backToNews": "← Volver a noticias",
+    "eyebrow": "Noticias de GIEE",
+    "heading": "Noticias y perspectivas",
+    "intro": "Actualizaciones, notas de investigación y aprendizajes compartidos del Global Inclusive Education Ecosystem.",
+    "readArticle": "Leer artículo",
+    "by": "por",
+    "empty": "Pronto habrá nuevos artículos."
   }
 }

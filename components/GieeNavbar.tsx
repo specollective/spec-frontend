@@ -23,7 +23,7 @@ import { TAB_PATH } from "../constants/giee-glass";
 // ([data-giee-panel]) stay as the no-JS fallback and as the measurement
 // source, and are hidden once the morph is running.
 
-type Section = "home" | "research" | "partner";
+type Section = "home" | "research" | "news" | "partner";
 
 const DESKTOP_BAND = 80; // compact height on the 1440 board (panel top is at 20)
 const PHONE_BAND = 76; // compact height in CSS px (panel top is at 10)
@@ -31,6 +31,7 @@ const PHONE_BAND = 76; // compact height in CSS px (panel top is at 10)
 function useSection(): Section {
   const { pathname } = useRouter();
   if (pathname.startsWith("/giee/research")) return "research";
+  if (pathname.startsWith("/giee/news")) return "news";
   if (pathname.startsWith("/giee/partner")) return "partner";
   return "home";
 }
@@ -286,6 +287,11 @@ export default function GieeNavbar() {
       href: "/giee/research",
       label: t("nav.research"),
       current: section === "research",
+    },
+    {
+      href: "/giee/news",
+      label: t("nav.news"),
+      current: section === "news",
     },
   ];
 
