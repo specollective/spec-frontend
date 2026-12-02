@@ -200,7 +200,9 @@ function useHeaderMorph(
     const phonePanel = document.querySelector<HTMLElement>('[data-giee-panel="phone"]');
     if (!root || (!desktopPanel && !phonePanel)) return;
 
-    const desktopHeight = Number(desktopPanel?.dataset.h) || DESKTOP_BAND;
+    // Board px: from data-h, or measured for an in-flow panel (news articles).
+    const fixedHeight = Number(desktopPanel?.dataset.h);
+    let desktopHeight = fixedHeight || DESKTOP_BAND;
     let phoneHeight = PHONE_BAND;
     let scale = 1; // rendered board width / 1440
     let raf = 0;
@@ -209,6 +211,7 @@ function useHeaderMorph(
     const measure = () => {
       if (phonePanel && phonePanel.offsetHeight) phoneHeight = phonePanel.offsetHeight;
       scale = (boardRef.current?.offsetWidth || 1440) / 1440;
+      if (!fixedHeight && desktopPanel?.offsetHeight) desktopHeight = desktopPanel.offsetHeight / scale;
     };
     const update = () => {
       raf = 0;
@@ -236,9 +239,9 @@ function useHeaderMorph(
     root.dataset.morph = "on";
 
     // The phone panel's height follows its title (fonts, language, width).
-    const ro =
-      phonePanel && "ResizeObserver" in window ? new ResizeObserver(onResize) : null;
+    const ro = "ResizeObserver" in window ? new ResizeObserver(onResize) : null;
     if (phonePanel) ro?.observe(phonePanel);
+    if (desktopPanel && !fixedHeight) ro?.observe(desktopPanel);
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onResize);
     return () => {

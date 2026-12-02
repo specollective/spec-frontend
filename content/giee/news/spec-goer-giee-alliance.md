@@ -2,7 +2,12 @@
 title: "A New Alliance for Responsible AI in Education: SPEC and GOER Join Forces Behind the Global Inclusive Education Ecosystem (GIEE) a UN-affiliated Geneva Forum - Global Impact Project"
 date: "2026-09-27"
 excerpt: "2026 marks a milestone for the Global Inclusive Education Ecosystem (GIEE): the Sustainable Progress and Equality Collective (SPEC) and the Global Online Education Regulator (GOER) are coming together as the Global Inclusive Education Ecosystem’s (GIEE's) two primary partners, uniting around a shared mission to make AI in education inclusive, accountable, and human-centered."
-author: "GIEE"
+authors:
+  - name: "Joe Torreggiani"
+    role: "Branding & Marketing, GIEE"
+  - name: "Dennise Rodríguez Ávila"
+    role: "Branding & Marketing, GIEE"
+partners: ["SPEC", "GOER"]
 ---
 
 2026 marks a milestone for the Global Inclusive Education Ecosystem (GIEE): the Sustainable Progress and Equality Collective (SPEC) and the Global Online Education Regulator (GOER) are coming together as the Global Inclusive Education Ecosystem’s (GIEE's) two primary partners, uniting around a shared mission to make AI in education inclusive, accountable, and human-centered.

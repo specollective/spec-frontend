@@ -12,6 +12,10 @@
     "partner": {
       "title": "Partner with GIEE — Join the AI Education Sandbox",
       "description": "Bring a case study, a proposal or a research question to GIEE's quality-assured sandbox for AI in education. Send our leadership team an inquiry."
+    },
+    "news": {
+      "title": "GIEE News — Updates on Inclusive AI in Education",
+      "description": "News, research notes and shared learning from the Global Inclusive Education Ecosystem, plus work about GIEE published by our partners."
     }
   },
   "nav": {
@@ -363,13 +367,58 @@
     "home": "GIEE"
   },
   "news": {
-    "back": "← Back to GIEE",
-    "backToNews": "← Back to News",
-    "eyebrow": "GIEE News",
-    "heading": "News & perspectives",
-    "intro": "Updates, research notes, and shared learning from the Global Inclusive Education Ecosystem.",
+    "titleLines": [
+      "News &",
+      "perspectives"
+    ],
+    "intro": "Updates, research notes and shared learning from the Global Inclusive Education Ecosystem, plus work about GIEE published by our partners elsewhere.",
+    "allNews": "All news",
+    "filters": {
+      "label": "Show",
+      "all": "All",
+      "giee": "GIEE articles",
+      "elsewhere": "Elsewhere"
+    },
+    "count": {
+      "all_one": "{{count}} item, newest first",
+      "all_other": "{{count}} items, newest first",
+      "giee_one": "{{count}} GIEE article",
+      "giee_other": "{{count}} GIEE articles, newest first",
+      "elsewhere_one": "{{count}} link to a partner site",
+      "elsewhere_other": "{{count}} links to partner sites, newest first"
+    },
+    "legendHere": "Read here on GIEE",
+    "legendAway": "Opens on the publisher’s site",
+    "latest": "Latest",
+    "gieeArticle": "GIEE article",
+    "elsewhere": "Elsewhere · {{source}}",
     "readArticle": "Read article",
-    "by": "by",
-    "empty": "New articles are on the way."
+    "openOn": "Open on {{source}}",
+    "newTab": "Opens in a new tab",
+    "newTabSr": "(opens {{domain}} in a new tab)",
+    "minRead": "{{count}} min read",
+    "team": "GIEE team",
+    "empty": "New articles are on the way.",
+    "stayTitle": "Stay in the loop",
+    "stayBody": "New articles also go out in the GIEE LinkedIn group, alongside public evidence reviews with our Case Study Leads.",
+    "stayCta": "Join the group",
+    "article": {
+      "label": "Article",
+      "published": "Published",
+      "writtenBy": "Written by",
+      "readingTime": "Reading time",
+      "minutes": "{{count}} min",
+      "onThisPage": "On this page",
+      "inThisArticle": "In this article",
+      "partners": "Partners in this article",
+      "share": "Share",
+      "copy": "Copy link",
+      "copied": "Link copied",
+      "backToAll": "Back to all news",
+      "backToTop": "Back to top",
+      "more": "More from the newsroom",
+      "allCount": "All news ({{count}})",
+      "read": "Read"
+    }
   }
 }

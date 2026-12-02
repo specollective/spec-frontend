@@ -2,7 +2,9 @@
 title: "Building the GIEE knowledge commons"
 date: "2026-09-22"
 excerpt: "A place for practical updates, research notes, and shared learning from the Global Inclusive Education Ecosystem."
-author: "GIEE"
+authors:
+  - name: "Oleg Shilin"
+    role: "Branding & Marketing, GIEE"
 ---
 
 The GIEE newsroom is a space for sharing the work behind a more inclusive and accountable approach to emerging technology.

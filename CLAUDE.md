@@ -71,6 +71,7 @@ Hosted on **DigitalOcean App Platform** (app name `spec-frontend`). A reference 
 - **Contentful CMS**: The homepage uses `getServerSideProps` with the `contentful` SDK to fetch hero content. Falls back to `constants/home-page-data.js` if Contentful is unavailable.
 - **Contact form**: `pages/api/contact.ts` receives POST data and sends email via Nodemailer/Gmail SMTP. The client-side wrapper is `utils/contact.ts`.
 - **Analytics**: opt-in aggregate page-view counters in PostgreSQL via Drizzle ORM. Collection is scoped to the sections registered in `utils/analytics/sections.ts` and enforced again in the database; see `docs/analytics-spec.md` before changing anything under `db/`, `utils/analytics/`, or `pages/api/page-views.ts`.
+- **GIEE news**: Markdown in `content/giee/news/` (frontmatter documented in `utils/gieeNews.ts`), built at build time by `pages/giee/news/`. A file with a `url` is an external "elsewhere" link with no page of its own.
 - No data fetching library (no SWR, React Query). No global state management.
 
 ### Styling

@@ -72,6 +72,26 @@ function Logo({ partner }: { partner: Partner }) {
   );
 }
 
+/** One partner's logo by name, its ink fitted into a w×h box (and on phones). */
+export function PartnerLogo({
+  name,
+  box,
+  phoneBox = box,
+}: {
+  name: string;
+  box: [number, number];
+  phoneBox?: [number, number];
+}) {
+  const partner = [...PRIMARY, ...PARTNERS].find((p) => p.name === name);
+  if (!partner) return null;
+  const [, , w, h] = partner.crop;
+  const fit = ([bw, bh]: [number, number]): [number, number] => {
+    const s = Math.min(bw / w, bh / h);
+    return [+(w * s).toFixed(2), +(h * s).toFixed(2)];
+  };
+  return <Logo partner={{ ...partner, desktop: fit(box), phone: fit(phoneBox) }} />;
+}
+
 /** The v3 partner strip: three primary partners above a row of all others. */
 export default function GieePartnerLogos({
   className = "",

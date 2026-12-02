@@ -24,5 +24,6 @@ export const SITEMAP_ROUTES = [
   { path: '/privacy/', changefreq: 'yearly', priority: 0.2 },
   { path: '/giee/', section: 'giee', changefreq: 'monthly', priority: 0.9 },
   { path: '/giee/research/', section: 'giee', changefreq: 'monthly', priority: 0.8 },
+  { path: '/giee/news/', section: 'giee', changefreq: 'weekly', priority: 0.7 },
   { path: '/giee/partner/', section: 'giee', changefreq: 'yearly', priority: 0.6 },
 ];

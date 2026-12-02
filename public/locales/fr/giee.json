@@ -12,6 +12,10 @@
     "partner": {
       "title": "Devenir partenaire du GIEE — Rejoindre le bac à sable",
       "description": "Proposez une étude de cas, un projet ou une question au bac à sable du GIEE pour l’IA en éducation. Envoyez une demande à notre équipe."
+    },
+    "news": {
+      "title": "Actualités du GIEE — L’IA inclusive dans l’éducation",
+      "description": "Actualités, notes de recherche et apprentissages partagés du Global Inclusive Education Ecosystem, et travaux sur le GIEE publiés par nos partenaires."
     }
   },
   "nav": {
@@ -363,13 +367,58 @@
     "home": "GIEE"
   },
   "news": {
-    "back": "← Retour au GIEE",
-    "backToNews": "← Retour aux actualités",
-    "eyebrow": "Actualités du GIEE",
-    "heading": "Actualités et perspectives",
-    "intro": "Actualités, notes de recherche et apprentissages partagés du Global Inclusive Education Ecosystem.",
-    "readArticle": "Lire l'article",
-    "by": "par",
-    "empty": "De nouveaux articles arrivent bientôt."
+    "titleLines": [
+      "Actualités et",
+      "perspectives"
+    ],
+    "intro": "Actualités, notes de recherche et apprentissages partagés du Global Inclusive Education Ecosystem, ainsi que des travaux sur le GIEE publiés ailleurs par nos partenaires.",
+    "allNews": "Toutes les actualités",
+    "filters": {
+      "label": "Afficher",
+      "all": "Tout",
+      "giee": "Articles du GIEE",
+      "elsewhere": "Ailleurs"
+    },
+    "count": {
+      "all_one": "{{count}} élément, du plus récent au plus ancien",
+      "all_other": "{{count}} éléments, du plus récent au plus ancien",
+      "giee_one": "{{count}} article du GIEE",
+      "giee_other": "{{count}} articles du GIEE, du plus récent au plus ancien",
+      "elsewhere_one": "{{count}} lien vers un site partenaire",
+      "elsewhere_other": "{{count}} liens vers des sites partenaires, du plus récent au plus ancien"
+    },
+    "legendHere": "À lire ici, sur le GIEE",
+    "legendAway": "S’ouvre sur le site de l’éditeur",
+    "latest": "À la une",
+    "gieeArticle": "Article du GIEE",
+    "elsewhere": "Ailleurs · {{source}}",
+    "readArticle": "Lire l’article",
+    "openOn": "Ouvrir sur {{source}}",
+    "newTab": "S’ouvre dans un nouvel onglet",
+    "newTabSr": "(ouvre {{domain}} dans un nouvel onglet)",
+    "minRead": "{{count}} min de lecture",
+    "team": "Équipe du GIEE",
+    "empty": "De nouveaux articles arrivent bientôt.",
+    "stayTitle": "Restez informé",
+    "stayBody": "Les nouveaux articles sont aussi publiés dans le groupe LinkedIn du GIEE, avec des revues publiques des données menées avec nos responsables d’études de cas.",
+    "stayCta": "Rejoindre le groupe",
+    "article": {
+      "label": "Article",
+      "published": "Publié le",
+      "writtenBy": "Rédigé par",
+      "readingTime": "Temps de lecture",
+      "minutes": "{{count}} min",
+      "onThisPage": "Sur cette page",
+      "inThisArticle": "Dans cet article",
+      "partners": "Partenaires cités dans cet article",
+      "share": "Partager",
+      "copy": "Copier le lien",
+      "copied": "Lien copié",
+      "backToAll": "Toutes les actualités",
+      "backToTop": "Haut de page",
+      "more": "Plus d’actualités",
+      "allCount": "Toutes les actualités ({{count}})",
+      "read": "Lire"
+    }
   }
 }

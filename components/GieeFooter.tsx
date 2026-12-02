@@ -22,11 +22,12 @@ import { GieeArrow, GieeMark, GlassLayers, Grain, ScaledBoard } from "./GieeGlas
 
 export const GIEE_LINKEDIN_GROUP_URL = "https://www.linkedin.com/groups/20130046/";
 
-type Variant = "home" | "research" | "partner";
+type Variant = "home" | "research" | "news" | "partner";
 
 function useVariant(): Variant {
   const { pathname } = useRouter();
   if (pathname.startsWith("/giee/research")) return "research";
+  if (pathname.startsWith("/giee/news")) return "news";
   if (pathname.startsWith("/giee/partner")) return "partner";
   return "home";
 }
@@ -106,7 +107,7 @@ export default function GieeFooter() {
       ? { href: "#p-form", label: t("cta.fillInquiry") }
       : { href: "/giee/partner", label: t("cta.partner") };
   const blue =
-    variant === "research"
+    variant === "research" || variant === "news"
       ? {
           href: "/giee",
           title: t("cta.newHere.title"),
@@ -129,7 +130,7 @@ export default function GieeFooter() {
     <div
       id="partner"
       className={`giee-on-navy relative z-[2] text-giee-navy ${
-        variant === "home" ? "mt-[88px]" : "mt-24 lg:mt-[168px]"
+        variant === "home" || variant === "news" ? "mt-[88px]" : "mt-24 lg:mt-[168px]"
       }`}
     >
       <div className="mx-auto max-w-[600px] lg:max-w-[1440px]">
@@ -238,6 +239,7 @@ export default function GieeFooter() {
                     { href: "/giee#about", label: t("footer.about") },
                     { href: "/giee#beliefs", label: t("footer.beliefs"), className: "hidden lg:block" },
                     { href: "/giee/research", label: t("footer.research") },
+                    { href: "/giee/news", label: t("nav.news") },
                   ]}
                 />
                 <FooterNav
