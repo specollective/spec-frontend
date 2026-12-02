@@ -1,6 +1,5 @@
 // Shared pieces for the GIEE newsroom (/giee/news and its articles).
 import { useTranslation } from "next-i18next/pages";
-import { GieeMark } from "./GieeGlass";
 import type { NewsAuthor, NewsItem } from "../utils/gieeNews";
 
 /** The v3 button hover: lift, and the big corner swaps sides. */
@@ -20,76 +19,15 @@ export function formatNewsDate(date: string, locale?: string) {
   }).format(new Date(`${monthOnly ? `${date}-01` : date}T00:00:00Z`));
 }
 
-// Avatar tints, as on the boards (ground / initials).
-const TINTS: [string, string][] = [
-  ["#F9DCEA", "#8A1F55"],
-  ["#DDE2FE", "#1E2A8A"],
-  ["#FCE9C6", "#6B4508"],
-  ["#DCEEDA", "#1F5A1A"],
-];
-
-const initials = (name: string) =>
-  name
-    .replace(/^(Dr|Prof|Mr|Ms|Mrs)\.?\s+/i, "")
-    .split(/\s+/)
-    .filter((w) => w[0].toLowerCase() !== w[0].toUpperCase())
-    .slice(0, 2)
-    .map((w) => w[0])
-    .join("")
-    .toUpperCase();
-
-function tint(name: string) {
-  let h = 0;
-  for (const c of name) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-  return TINTS[h % TINTS.length];
-}
-
-const AVATAR = {
-  sm: "h-6 w-6 rounded-[5px_5px_12px_5px] text-[9px] lg:h-[26px] lg:w-[26px] lg:rounded-[6px_6px_14px_6px] lg:text-[10px]",
-  lg: "h-9 w-9 rounded-[8px_8px_19px_8px] text-[14px] lg:h-10 lg:w-10 lg:rounded-[9px_9px_22px_9px] lg:text-[15px]",
-};
-
-/** A square-ish initials tile; no authors means the GIEE team (the mark). */
-export function Avatar({
-  author,
-  size = "sm",
-  ring = "#FAF8F1",
-  className = "",
-}: {
-  author?: NewsAuthor;
-  size?: "sm" | "lg";
-  ring?: string;
-  className?: string;
-}) {
-  const [bg, fg] = author ? tint(author.name) : ["#111322", "#F1ECDB"];
-  return (
-    <span
-      aria-hidden="true"
-      className={`inline-flex flex-none items-center justify-center font-bold tracking-[0.02em] ${AVATAR[size]} ${className}`}
-      style={{ background: bg, color: fg, boxShadow: `0 0 0 2px ${ring}` }}
-    >
-      {author ? initials(author.name) : <GieeMark tone="cream" className="h-[11px] w-4" />}
-    </span>
-  );
-}
-
-/** Overlapping avatars and the names: "Joe Torreggiani & Dennise Rodríguez Ávila". */
-export function Byline({ authors, ring }: { authors: NewsAuthor[]; ring?: string }) {
+/** One name per line, as written ("Myriam Da Silva, CheckIT Learning"). */
+export function Byline({ authors }: { authors: NewsAuthor[] }) {
   const { t } = useTranslation("giee");
+  const names = authors.length ? authors.map((a) => a.name) : [t("news.team")];
   return (
-    <span className="flex items-center gap-2">
-      <span className="flex flex-none pl-[2px]">
-        {authors.length ? (
-          authors.map((a, i) => (
-            <Avatar key={a.name} author={a} ring={ring} className={i ? "-ml-[6px]" : ""} />
-          ))
-        ) : (
-          <Avatar ring={ring} />
-        )}
-      </span>
-      <span className="text-[13px] font-semibold leading-[1.3] lg:text-[14px]">
-        {authors.length ? authors.map((a) => a.name).join(" & ") : t("news.team")}
-      </span>
+    <span className="flex flex-col gap-1 text-[13px] font-semibold leading-[1.3] lg:text-[14px]">
+      {names.map((name) => (
+        <span key={name}>{name}</span>
+      ))}
     </span>
   );
 }

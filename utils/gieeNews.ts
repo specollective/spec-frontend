@@ -15,6 +15,8 @@ import { marked, type Tokens } from "marked";
 //   partners: ["SPEC", "GOER"]  # optional; logos from GieePartnerLogos
 //   url: "https://…"            # elsewhere items only: listed, links out,
 //   source: "GOER"              # no page here; source defaults to the host
+//
+// Items on the same date keep file-name order (hence 1-…, 2-… prefixes).
 
 export interface NewsAuthor {
   name: string;

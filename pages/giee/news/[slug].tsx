@@ -9,7 +9,6 @@ import { PartnerLogo } from "../../../components/GieePartnerLogos";
 import {
   ArrowOut,
   ArrowRight,
-  Avatar,
   Byline,
   btnHover,
   formatNewsDate,
@@ -219,7 +218,7 @@ export default function GieeNewsArticlePage({ article, next, total }: Props) {
                 <span className="text-[13px] font-medium text-giee-muted lg:text-[15px]">
                   {formatNewsDate(next.date, locale)} · {t("news.minRead", { count: next.readingMinutes })}
                 </span>
-                <Byline authors={next.authors} ring="#F1ECDB" />
+                <Byline authors={next.authors} />
                 <span
                   lang={next.lang !== locale ? next.lang : undefined}
                   className="max-w-[520px] text-[22px] font-bold leading-[1.08] tracking-[-0.02em] [text-wrap:pretty] lg:text-[32px] lg:leading-[1.05] lg:tracking-[-0.025em]"
@@ -313,8 +312,7 @@ function Authors({ article }: { article: NewsArticle }) {
   return (
     <ul className="m-0 flex list-none flex-col gap-3 p-0">
       {authors.map((a, i) => (
-        <li key={a?.name ?? i} className="flex items-center gap-3">
-          <Avatar author={a} size="lg" />
+        <li key={a?.name ?? i}>
           <span className="flex flex-col gap-[2px]">
             <span className="text-[15px] font-semibold lg:text-[16px]">{a?.name ?? t("news.team")}</span>
             {a?.role && <span className="text-[13px] font-medium text-giee-muted">{a.role}</span>}

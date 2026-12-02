@@ -43,7 +43,8 @@ export default function GieeNewsPage({ items }: Props) {
 
   const giee = items.filter((i) => !i.url);
   const counts = { all: items.length, giee: giee.length, elsewhere: items.length - giee.length };
-  const featured = giee[0]?.slug;
+  // The big "Latest" row only when the newest item is our own article.
+  const featured = items[0] && !items[0].url ? items[0].slug : undefined;
   const shown = items.filter((i) => filter === "all" || (filter === "giee") === !i.url);
 
   return (
@@ -185,6 +186,8 @@ function NewsRow({ item, featured }: { item: NewsItem; featured: boolean }) {
     ? { href: item.url!, target: "_blank", rel: "noopener noreferrer" }
     : { href: `/giee/news/${item.slug}` };
   const Anchor = external ? "a" : Link;
+  // Outside pieces with no named author get no byline (not "GIEE team").
+  const byline = external && !item.authors.length ? null : <Byline authors={item.authors} />;
   // Copy without a translation stays English: say so to screen readers.
   const lang = item.lang !== i18n.language ? item.lang : undefined;
 
@@ -199,9 +202,7 @@ function NewsRow({ item, featured }: { item: NewsItem; featured: boolean }) {
         <span className={`hidden flex-col gap-[6px] lg:flex ${featured ? "pt-11" : "pt-1"}`}>
           <span className="text-[16px] font-semibold">{date}</span>
           <span className="text-[14px] font-medium text-giee-muted [overflow-wrap:anywhere]">{sub}</span>
-          <span className="mt-[10px]">
-            <Byline authors={item.authors} />
-          </span>
+          {byline && <span className="mt-[10px]">{byline}</span>}
         </span>
 
         <span className={`flex flex-col gap-[10px] ${featured ? "lg:gap-4" : "lg:gap-3"}`}>
@@ -209,9 +210,7 @@ function NewsRow({ item, featured }: { item: NewsItem; featured: boolean }) {
           <span className="text-[13px] font-medium leading-[1.4] text-giee-muted [overflow-wrap:anywhere] lg:hidden">
             {date} · {sub}
           </span>
-          <span className="lg:hidden">
-            <Byline authors={item.authors} />
-          </span>
+          {byline && <span className="lg:hidden">{byline}</span>}
           <span lang={lang} className={`max-w-[900px] [text-wrap:pretty] ${title}`}>{item.title}</span>
           <span
             lang={lang}
