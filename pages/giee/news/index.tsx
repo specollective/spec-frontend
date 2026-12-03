@@ -195,7 +195,7 @@ function NewsRow({ item, featured }: { item: NewsItem; featured: boolean }) {
     <li className="border-b border-giee-rule">
       <Anchor
         {...linkProps}
-        className={`group flex flex-col gap-[10px] pb-6 pt-[22px] transition-colors duration-200 lg:grid lg:grid-cols-[220px_minmax(0,1fr)_220px] lg:items-start lg:gap-x-8 lg:px-[22px] ${tint} ${
+        className={`group flex flex-col gap-[10px] pb-6 pt-[22px] transition-colors duration-200 lg:grid lg:grid-cols-[220px_minmax(0,1fr)_minmax(220px,max-content)] lg:items-start lg:gap-x-8 lg:px-[22px] ${tint} ${
           featured ? "lg:pb-12 lg:pt-11" : external ? "lg:py-[30px]" : "lg:py-8"
         }`}
       >
