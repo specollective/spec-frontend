@@ -177,7 +177,7 @@ export default function GieeFooter() {
               href={GIEE_LINKEDIN_GROUP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="group absolute left-[16px] top-[532px] flex h-[214px] w-[150px] flex-col justify-between pb-[18px] pl-5 pt-[58px] text-giee-navy lg:left-[916px] lg:top-[118px] lg:h-[256px] lg:w-[420px] lg:p-0"
+              className="group absolute left-[16px] top-[532px] flex h-[214px] w-[150px] flex-col gap-[14px] pb-[18px] pl-5 pt-[58px] text-giee-navy lg:left-[916px] lg:top-[118px] lg:h-auto lg:w-[420px] lg:gap-6 lg:p-0"
             >
               <span className="flex flex-col gap-3">
                 <span className="text-[20px] font-bold leading-[1.05] tracking-[-0.015em] lg:text-[32px] lg:leading-[1.02] lg:tracking-[-0.025em]">
@@ -187,7 +187,7 @@ export default function GieeFooter() {
                   {t("cta.community.body")}
                 </span>
               </span>
-              <span className="self-start text-[14px] font-medium lg:self-end lg:text-[17px]">
+              <span className="self-start text-[14px] font-medium lg:text-[17px]">
                 <span className={groupUnderline}>
                   <span className="lg:hidden">{t("cta.community.short")}</span>
                   <span className="hidden lg:inline">{t("cta.community.link")}</span>
