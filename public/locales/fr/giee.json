@@ -7,7 +7,7 @@
     },
     "research": {
       "title": "Recherche GIEE — Études de cas sur l’IA en éducation",
-      "description": "Sept études de cas sur trois continents testent l’IA dans des écoles, cliniques et communautés. Explorez la recherche du GIEE et ses partenaires."
+      "description": "Six études de cas sur trois continents testent l’IA dans des écoles, cliniques et communautés. Explorez la recherche du GIEE et ses partenaires."
     },
     "partner": {
       "title": "Devenir partenaire du GIEE — Rejoindre le bac à sable",
@@ -211,30 +211,14 @@
         "CheckIT Learning (CLEO LMS Platform)",
         "Exceptional Learners Collaborative"
       ]
-    },
-    {
-      "slug": "flowwwly",
-      "name": "Flowwwly : de la dépendance aux écrans au sens",
-      "summary": "Une application centrée sur l’humain qui aide les jeunes à troquer le temps d’écran contre du sens et de l’action.",
-      "description": "Trop d’écrans, trop peu de sens : cette étude examine comment Flowwwly associe découverte de soi, accompagnement par l’IA et défis concrets pour aider les jeunes à prendre de meilleures habitudes et à s’engager dans ce qui compte pour eux.",
-      "locations": [
-        {
-          "name": "En ligne · appli Flowwwly",
-          "region": "online"
-        }
-      ],
-      "partners": [
-        "Flowwwly",
-        "GOER"
-      ]
     }
   ],
   "research": {
     "titleLines": [
-      "Sept études de cas",
+      "Six études de cas",
       "sur trois continents"
     ],
-    "intro": "Le GIEE fonctionne comme un bac à sable à qualité contrôlée : un lieu pour tester l’IA dans de vraies écoles, cliniques et communautés, avec 17 organisations partenaires. Ce que nous apprenons remonte jusqu’aux politiques internationales, guidé par les principes du GLQF et du GOER.",
+    "intro": "Le GIEE fonctionne comme un bac à sable à qualité contrôlée : un lieu pour tester l’IA dans de vraies écoles, cliniques et communautés, avec 16 organisations partenaires. Ce que nous apprenons remonte jusqu’aux politiques internationales, guidé par les principes du GLQF et du GOER.",
     "listLabel": "Études de cas actives et partenaires de l’écosystème",
     "ecosystemPartners": "Partenaires de l’écosystème",
     "partnersTitle": "Partenaires"

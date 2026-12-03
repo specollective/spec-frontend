@@ -7,7 +7,7 @@
     },
     "research": {
       "title": "GIEE Research — AI in Education Case Studies",
-      "description": "Seven case studies on three continents test AI in real schools, clinics and communities. Explore the GIEE research portfolio and its ecosystem partners."
+      "description": "Six case studies on three continents test AI in real schools, clinics and communities. Explore the GIEE research portfolio and its ecosystem partners."
     },
     "partner": {
       "title": "Partner with GIEE — Join the AI Education Sandbox",
@@ -211,30 +211,14 @@
         "CheckIT Learning (CLEO LMS Platform)",
         "Exceptional Learners Collaborative"
       ]
-    },
-    {
-      "slug": "flowwwly",
-      "name": "Flowwwly: From Screen Dependency to Purpose",
-      "summary": "A human-centred app that helps young people trade screen time for purpose and real-world action.",
-      "description": "Too much screen time, too little sense of purpose: this study looks at how Flowwwly combines purpose discovery, AI-supported guidance and real-world challenges to help young people build healthier habits and get involved in things that matter to them.",
-      "locations": [
-        {
-          "name": "Online · Flowwwly app",
-          "region": "online"
-        }
-      ],
-      "partners": [
-        "Flowwwly",
-        "GOER"
-      ]
     }
   ],
   "research": {
     "titleLines": [
-      "Seven case studies",
+      "Six case studies",
       "on three continents"
     ],
-    "intro": "GIEE works as a quality-assured sandbox: a place to test AI in real schools, clinics and communities, with 17 partner organisations. What we learn goes up to international policy, guided by GLQF and GOER principles.",
+    "intro": "GIEE works as a quality-assured sandbox: a place to test AI in real schools, clinics and communities, with 16 partner organisations. What we learn goes up to international policy, guided by GLQF and GOER principles.",
     "listLabel": "Active case studies and ecosystem partners",
     "ecosystemPartners": "Ecosystem partners",
     "partnersTitle": "Partners"

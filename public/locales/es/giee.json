@@ -7,7 +7,7 @@
     },
     "research": {
       "title": "Investigación GIEE — Estudios de caso de IA en educación",
-      "description": "Siete estudios de caso en tres continentes prueban la IA en escuelas, clínicas y comunidades. Explora la investigación de GIEE y sus socios."
+      "description": "Seis estudios de caso en tres continentes prueban la IA en escuelas, clínicas y comunidades. Explora la investigación de GIEE y sus socios."
     },
     "partner": {
       "title": "Colabora con GIEE — Únete al sandbox de IA educativa",
@@ -211,30 +211,14 @@
         "CheckIT Learning (CLEO LMS Platform)",
         "Exceptional Learners Collaborative"
       ]
-    },
-    {
-      "slug": "flowwwly",
-      "name": "Flowwwly: de la dependencia de las pantallas al propósito",
-      "summary": "Una app centrada en las personas que ayuda a los jóvenes a cambiar tiempo de pantalla por propósito y acción.",
-      "description": "Demasiada pantalla y poco propósito: este estudio analiza cómo Flowwwly combina el descubrimiento de propósito, la orientación con IA y retos del mundo real para ayudar a los jóvenes a crear hábitos más sanos e implicarse en lo que les importa.",
-      "locations": [
-        {
-          "name": "En línea · app Flowwwly",
-          "region": "online"
-        }
-      ],
-      "partners": [
-        "Flowwwly",
-        "GOER"
-      ]
     }
   ],
   "research": {
     "titleLines": [
-      "Siete estudios de caso",
+      "Seis estudios de caso",
       "en tres continentes"
     ],
-    "intro": "GIEE funciona como un sandbox con calidad garantizada: un lugar para probar la IA en escuelas, clínicas y comunidades reales, con 17 organizaciones socias. Lo que aprendemos llega a la política internacional, guiado por los principios de GLQF y GOER.",
+    "intro": "GIEE funciona como un sandbox con calidad garantizada: un lugar para probar la IA en escuelas, clínicas y comunidades reales, con 16 organizaciones socias. Lo que aprendemos llega a la política internacional, guiado por los principios de GLQF y GOER.",
     "listLabel": "Estudios de caso activos y socios del ecosistema",
     "ecosystemPartners": "Socios del ecosistema",
     "partnersTitle": "Socios"

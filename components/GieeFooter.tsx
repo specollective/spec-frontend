@@ -21,6 +21,7 @@ import { GieeArrow, GieeMark, GlassLayers, Grain, ScaledBoard } from "./GieeGlas
 // layers are duplicated, and those are aria-hidden.
 
 export const GIEE_LINKEDIN_GROUP_URL = "https://www.linkedin.com/groups/20130046/";
+const SPEC_URL = "https://specollective.org";
 
 type Variant = "home" | "research" | "news" | "partner";
 
@@ -258,14 +259,14 @@ export default function GieeFooter() {
                       ),
                     },
                     { href: "/giee/partner#p-form", label: t("footer.contact"), className: "hidden lg:block" },
-                    { href: "/", label: t("footer.spec"), className: "lg:hidden" },
+                    { href: SPEC_URL, external: true, label: t("footer.spec"), className: "lg:hidden" },
                   ]}
                 />
                 <FooterNav
                   className="hidden lg:col-span-2 lg:col-start-11 lg:flex"
                   label={t("footer.spec")}
                   links={[
-                    { href: "/", label: t("footer.specSite") },
+                    { href: SPEC_URL, external: true, label: t("footer.specSite") },
                     { href: "/privacy", label: t("footer.privacy") },
                   ]}
                 />

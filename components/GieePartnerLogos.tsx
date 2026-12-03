@@ -32,7 +32,6 @@ const PARTNERS: Partner[] = [
   { name: "Win The Toss", src: "/partners/win-the-toss.svg", crop: [23.9, 0, 112.2, 90], desktop: [74.8, 60], phone: [48.62, 39] },
   { name: "Symbol", src: "/partners/symbol.svg", crop: [35, 0, 90.1, 90], desktop: [60.07, 60], phone: [43, 42.95] },
   { name: "Motum", src: "/partners/motum.svg", crop: [10.9, 30.4, 138.2, 29.2], desktop: [88, 18.59], phone: [74, 15.64] },
-  { name: "FLOWWWY", src: "/partners/flowwwy.svg", crop: [9.9, 30.3, 140.2, 29.4], desktop: [88, 18.46], phone: [80, 16.78] },
   { name: "Glitch", src: "/partners/Glitch.svg", crop: [10.1, 26.8, 139.8, 36.4], desktop: [88, 22.91], phone: [80, 20.83] },
   { name: "Exceptional Learners Collaborative", src: "/partners/elc.svg", crop: [37.9, 3.2, 84.2, 83.6], desktop: [60.43, 60], phone: [45.32, 45] },
 ];
@@ -118,7 +117,7 @@ export default function GieePartnerLogos({
       </ul>
       <ul
         aria-label={t("partnerLogos.others")}
-        className="isolate m-0 grid list-none grid-cols-2 gap-px border-b border-giee-rule bg-giee-rule p-0 sm:grid-cols-5 lg:grid-cols-10"
+        className="isolate m-0 grid list-none grid-cols-3 gap-px border-b border-giee-rule bg-giee-rule p-0 lg:grid-cols-9"
       >
         {PARTNERS.map((p) => (
           <li
