@@ -21,12 +21,14 @@ import { GieeArrow, GieeMark, GlassLayers, Grain, ScaledBoard } from "./GieeGlas
 // layers are duplicated, and those are aria-hidden.
 
 export const GIEE_LINKEDIN_GROUP_URL = "https://www.linkedin.com/groups/20130046/";
+const SPEC_URL = "https://specollective.org";
 
-type Variant = "home" | "research" | "partner";
+type Variant = "home" | "research" | "news" | "partner";
 
 function useVariant(): Variant {
   const { pathname } = useRouter();
   if (pathname.startsWith("/giee/research")) return "research";
+  if (pathname.startsWith("/giee/news")) return "news";
   if (pathname.startsWith("/giee/partner")) return "partner";
   return "home";
 }
@@ -106,7 +108,7 @@ export default function GieeFooter() {
       ? { href: "#p-form", label: t("cta.fillInquiry") }
       : { href: "/giee/partner", label: t("cta.partner") };
   const blue =
-    variant === "research"
+    variant === "research" || variant === "news"
       ? {
           href: "/giee",
           title: t("cta.newHere.title"),
@@ -129,7 +131,7 @@ export default function GieeFooter() {
     <div
       id="partner"
       className={`giee-on-navy relative z-[2] text-giee-navy ${
-        variant === "home" ? "mt-[88px]" : "mt-24 lg:mt-[168px]"
+        variant === "home" || variant === "news" ? "mt-[88px]" : "mt-24 lg:mt-[168px]"
       }`}
     >
       <div className="mx-auto max-w-[600px] lg:max-w-[1440px]">
@@ -175,7 +177,7 @@ export default function GieeFooter() {
               href={GIEE_LINKEDIN_GROUP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="group absolute left-[16px] top-[532px] flex h-[214px] w-[150px] flex-col justify-between pb-[18px] pl-5 pt-[58px] text-giee-navy lg:left-[916px] lg:top-[118px] lg:h-[256px] lg:w-[420px] lg:p-0"
+              className="group absolute left-[16px] top-[532px] flex h-[214px] w-[150px] flex-col gap-[14px] pb-[18px] pl-5 pt-[58px] text-giee-navy lg:left-[916px] lg:top-[118px] lg:h-auto lg:w-[420px] lg:gap-6 lg:p-0"
             >
               <span className="flex flex-col gap-3">
                 <span className="text-[20px] font-bold leading-[1.05] tracking-[-0.015em] lg:text-[32px] lg:leading-[1.02] lg:tracking-[-0.025em]">
@@ -185,7 +187,7 @@ export default function GieeFooter() {
                   {t("cta.community.body")}
                 </span>
               </span>
-              <span className="self-start text-[14px] font-medium lg:self-end lg:text-[17px]">
+              <span className="self-start text-[14px] font-medium lg:text-[17px]">
                 <span className={groupUnderline}>
                   <span className="lg:hidden">{t("cta.community.short")}</span>
                   <span className="hidden lg:inline">{t("cta.community.link")}</span>
@@ -238,6 +240,7 @@ export default function GieeFooter() {
                     { href: "/giee#about", label: t("footer.about") },
                     { href: "/giee#beliefs", label: t("footer.beliefs"), className: "hidden lg:block" },
                     { href: "/giee/research", label: t("footer.research") },
+                    { href: "/giee/news", label: t("nav.news") },
                   ]}
                 />
                 <FooterNav
@@ -256,14 +259,14 @@ export default function GieeFooter() {
                       ),
                     },
                     { href: "/giee/partner#p-form", label: t("footer.contact"), className: "hidden lg:block" },
-                    { href: "/", label: t("footer.spec"), className: "lg:hidden" },
+                    { href: SPEC_URL, external: true, label: t("footer.spec"), className: "lg:hidden" },
                   ]}
                 />
                 <FooterNav
                   className="hidden lg:col-span-2 lg:col-start-11 lg:flex"
                   label={t("footer.spec")}
                   links={[
-                    { href: "/", label: t("footer.specSite") },
+                    { href: SPEC_URL, external: true, label: t("footer.specSite") },
                     { href: "/privacy", label: t("footer.privacy") },
                   ]}
                 />

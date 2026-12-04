@@ -1,7 +1,7 @@
 import { INDEXABLE, SITEMAP_ROUTES } from "../constants/seo";
 import { DEFAULT_LOCALE, LOCALES, absoluteUrl } from "./seo";
 
-type Route = {
+export type Route = {
   path: string;
   section?: keyof typeof INDEXABLE;
   changefreq: string;

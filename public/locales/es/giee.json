@@ -7,11 +7,15 @@
     },
     "research": {
       "title": "Investigación GIEE — Estudios de caso de IA en educación",
-      "description": "Siete estudios de caso en tres continentes prueban la IA en escuelas, clínicas y comunidades. Explora la investigación de GIEE y sus socios."
+      "description": "Seis estudios de caso en tres continentes prueban la IA en escuelas, clínicas y comunidades. Explora la investigación de GIEE y sus socios."
     },
     "partner": {
       "title": "Colabora con GIEE — Únete al sandbox de IA educativa",
       "description": "Trae un estudio de caso, una propuesta o una pregunta al sandbox de GIEE para la IA en educación. Envía una solicitud a nuestro equipo."
+    },
+    "news": {
+      "title": "Noticias de GIEE — IA inclusiva en la educación",
+      "description": "Noticias, notas de investigación y aprendizajes compartidos del Global Inclusive Education Ecosystem, y trabajos sobre GIEE publicados por nuestros socios."
     }
   },
   "nav": {
@@ -25,12 +29,13 @@
     "wordmarkLine2": "Education Ecosystem",
     "language": "Idioma",
     "switchTo": "Cambiar a {{language}}",
-    "menu": "Menú"
+    "menu": "Menú",
+    "news": "Noticias"
   },
   "hero": {
     "titleLines": [
-      "Una IA segura",
-      "e inclusiva para",
+      "Un futuro seguro",
+      "e inclusivo para",
       "la educación"
     ],
     "together": "juntos",
@@ -206,30 +211,14 @@
         "CheckIT Learning (CLEO LMS Platform)",
         "Exceptional Learners Collaborative"
       ]
-    },
-    {
-      "slug": "flowwwly",
-      "name": "Flowwwly: de la dependencia de las pantallas al propósito",
-      "summary": "Una app centrada en las personas que ayuda a los jóvenes a cambiar tiempo de pantalla por propósito y acción.",
-      "description": "Demasiada pantalla y poco propósito: este estudio analiza cómo Flowwwly combina el descubrimiento de propósito, la orientación con IA y retos del mundo real para ayudar a los jóvenes a crear hábitos más sanos e implicarse en lo que les importa.",
-      "locations": [
-        {
-          "name": "En línea · app Flowwwly",
-          "region": "online"
-        }
-      ],
-      "partners": [
-        "Flowwwly",
-        "GOER"
-      ]
     }
   ],
   "research": {
     "titleLines": [
-      "Siete estudios de caso",
+      "Seis estudios de caso",
       "en tres continentes"
     ],
-    "intro": "GIEE funciona como un sandbox con calidad garantizada: un lugar para probar la IA en escuelas, clínicas y comunidades reales, con 17 organizaciones socias. Lo que aprendemos llega a la política internacional, guiado por los principios de GLQF y GOER.",
+    "intro": "GIEE funciona como un sandbox con calidad garantizada: un lugar para probar la IA en escuelas, clínicas y comunidades reales, con 16 organizaciones socias. Lo que aprendemos llega a la política internacional, guiado por los principios de GLQF y GOER.",
     "listLabel": "Estudios de caso activos y socios del ecosistema",
     "ecosystemPartners": "Socios del ecosistema",
     "partnersTitle": "Socios"
@@ -360,5 +349,60 @@
   },
   "breadcrumb": {
     "home": "GIEE"
+  },
+  "news": {
+    "titleLines": [
+      "Noticias y",
+      "perspectivas"
+    ],
+    "intro": "Novedades, notas de investigación y aprendizajes compartidos del Global Inclusive Education Ecosystem, además de trabajos sobre GIEE que nuestros socios publican en otros sitios.",
+    "allNews": "Todas las noticias",
+    "filters": {
+      "label": "Mostrar",
+      "all": "Todo",
+      "giee": "Artículos de GIEE",
+      "elsewhere": "En otros sitios"
+    },
+    "count": {
+      "all_one": "{{count}} elemento, lo más reciente primero",
+      "all_other": "{{count}} elementos, lo más reciente primero",
+      "giee_one": "{{count}} artículo de GIEE",
+      "giee_other": "{{count}} artículos de GIEE, lo más reciente primero",
+      "elsewhere_one": "{{count}} enlace a un sitio socio",
+      "elsewhere_other": "{{count}} enlaces a sitios de socios, lo más reciente primero"
+    },
+    "legendHere": "Se lee aquí, en GIEE",
+    "legendAway": "Se abre en el sitio del editor",
+    "latest": "Lo último",
+    "gieeArticle": "Artículo de GIEE",
+    "elsewhere": "En otro sitio · {{source}}",
+    "readArticle": "Leer artículo",
+    "openOn": "Abrir en {{source}}",
+    "newTab": "Se abre en una pestaña nueva",
+    "newTabSr": "(abre {{domain}} en una pestaña nueva)",
+    "minRead": "{{count}} min de lectura",
+    "team": "Equipo de GIEE",
+    "empty": "Pronto habrá nuevos artículos.",
+    "stayTitle": "Mantente al día",
+    "stayBody": "Los nuevos artículos también se publican en el grupo de LinkedIn de GIEE, junto con revisiones públicas de evidencia con nuestros responsables de casos de estudio.",
+    "stayCta": "Únete al grupo",
+    "article": {
+      "label": "Artículo",
+      "published": "Publicado",
+      "writtenBy": "Escrito por",
+      "readingTime": "Tiempo de lectura",
+      "minutes": "{{count}} min",
+      "onThisPage": "En esta página",
+      "inThisArticle": "En este artículo",
+      "partners": "Socios en este artículo",
+      "share": "Compartir",
+      "copy": "Copiar enlace",
+      "copied": "Enlace copiado",
+      "backToAll": "Volver a todas las noticias",
+      "backToTop": "Volver arriba",
+      "more": "Más noticias",
+      "allCount": "Todas las noticias ({{count}})",
+      "read": "Leer"
+    }
   }
 }

@@ -7,11 +7,15 @@
     },
     "research": {
       "title": "Recherche GIEE — Études de cas sur l’IA en éducation",
-      "description": "Sept études de cas sur trois continents testent l’IA dans des écoles, cliniques et communautés. Explorez la recherche du GIEE et ses partenaires."
+      "description": "Six études de cas sur trois continents testent l’IA dans des écoles, cliniques et communautés. Explorez la recherche du GIEE et ses partenaires."
     },
     "partner": {
       "title": "Devenir partenaire du GIEE — Rejoindre le bac à sable",
       "description": "Proposez une étude de cas, un projet ou une question au bac à sable du GIEE pour l’IA en éducation. Envoyez une demande à notre équipe."
+    },
+    "news": {
+      "title": "Actualités du GIEE — L’IA inclusive dans l’éducation",
+      "description": "Actualités, notes de recherche et apprentissages partagés du Global Inclusive Education Ecosystem, et travaux sur le GIEE publiés par nos partenaires."
     }
   },
   "nav": {
@@ -25,12 +29,13 @@
     "wordmarkLine2": "Education Ecosystem",
     "language": "Langue",
     "switchTo": "Passer en {{language}}",
-    "menu": "Menu"
+    "menu": "Menu",
+    "news": "Actualités"
   },
   "hero": {
     "titleLines": [
-      "Construire une IA",
-      "sûre et inclusive",
+      "Construire un avenir",
+      "sûr et inclusif",
       "pour l’éducation"
     ],
     "together": "ensemble",
@@ -206,30 +211,14 @@
         "CheckIT Learning (CLEO LMS Platform)",
         "Exceptional Learners Collaborative"
       ]
-    },
-    {
-      "slug": "flowwwly",
-      "name": "Flowwwly : de la dépendance aux écrans au sens",
-      "summary": "Une application centrée sur l’humain qui aide les jeunes à troquer le temps d’écran contre du sens et de l’action.",
-      "description": "Trop d’écrans, trop peu de sens : cette étude examine comment Flowwwly associe découverte de soi, accompagnement par l’IA et défis concrets pour aider les jeunes à prendre de meilleures habitudes et à s’engager dans ce qui compte pour eux.",
-      "locations": [
-        {
-          "name": "En ligne · appli Flowwwly",
-          "region": "online"
-        }
-      ],
-      "partners": [
-        "Flowwwly",
-        "GOER"
-      ]
     }
   ],
   "research": {
     "titleLines": [
-      "Sept études de cas",
+      "Six études de cas",
       "sur trois continents"
     ],
-    "intro": "Le GIEE fonctionne comme un bac à sable à qualité contrôlée : un lieu pour tester l’IA dans de vraies écoles, cliniques et communautés, avec 17 organisations partenaires. Ce que nous apprenons remonte jusqu’aux politiques internationales, guidé par les principes du GLQF et du GOER.",
+    "intro": "Le GIEE fonctionne comme un bac à sable à qualité contrôlée : un lieu pour tester l’IA dans de vraies écoles, cliniques et communautés, avec 16 organisations partenaires. Ce que nous apprenons remonte jusqu’aux politiques internationales, guidé par les principes du GLQF et du GOER.",
     "listLabel": "Études de cas actives et partenaires de l’écosystème",
     "ecosystemPartners": "Partenaires de l’écosystème",
     "partnersTitle": "Partenaires"
@@ -360,5 +349,60 @@
   },
   "breadcrumb": {
     "home": "GIEE"
+  },
+  "news": {
+    "titleLines": [
+      "Actualités et",
+      "perspectives"
+    ],
+    "intro": "Actualités, notes de recherche et apprentissages partagés du Global Inclusive Education Ecosystem, ainsi que des travaux sur le GIEE publiés ailleurs par nos partenaires.",
+    "allNews": "Toutes les actualités",
+    "filters": {
+      "label": "Afficher",
+      "all": "Tout",
+      "giee": "Articles du GIEE",
+      "elsewhere": "Ailleurs"
+    },
+    "count": {
+      "all_one": "{{count}} élément, du plus récent au plus ancien",
+      "all_other": "{{count}} éléments, du plus récent au plus ancien",
+      "giee_one": "{{count}} article du GIEE",
+      "giee_other": "{{count}} articles du GIEE, du plus récent au plus ancien",
+      "elsewhere_one": "{{count}} lien vers un site partenaire",
+      "elsewhere_other": "{{count}} liens vers des sites partenaires, du plus récent au plus ancien"
+    },
+    "legendHere": "À lire ici, sur le GIEE",
+    "legendAway": "S’ouvre sur le site de l’éditeur",
+    "latest": "À la une",
+    "gieeArticle": "Article du GIEE",
+    "elsewhere": "Ailleurs · {{source}}",
+    "readArticle": "Lire l’article",
+    "openOn": "Ouvrir sur {{source}}",
+    "newTab": "S’ouvre dans un nouvel onglet",
+    "newTabSr": "(ouvre {{domain}} dans un nouvel onglet)",
+    "minRead": "{{count}} min de lecture",
+    "team": "Équipe du GIEE",
+    "empty": "De nouveaux articles arrivent bientôt.",
+    "stayTitle": "Restez informé",
+    "stayBody": "Les nouveaux articles sont aussi publiés dans le groupe LinkedIn du GIEE, avec des revues publiques des données menées avec nos responsables d’études de cas.",
+    "stayCta": "Rejoindre le groupe",
+    "article": {
+      "label": "Article",
+      "published": "Publié le",
+      "writtenBy": "Rédigé par",
+      "readingTime": "Temps de lecture",
+      "minutes": "{{count}} min",
+      "onThisPage": "Sur cette page",
+      "inThisArticle": "Dans cet article",
+      "partners": "Partenaires cités dans cet article",
+      "share": "Partager",
+      "copy": "Copier le lien",
+      "copied": "Lien copié",
+      "backToAll": "Toutes les actualités",
+      "backToTop": "Haut de page",
+      "more": "Plus d’actualités",
+      "allCount": "Toutes les actualités ({{count}})",
+      "read": "Lire"
+    }
   }
 }
